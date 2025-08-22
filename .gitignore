@@ -1,0 +1,9 @@
+# OS system files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Node modules (if you later add npm dependencies)
+node_modules/
